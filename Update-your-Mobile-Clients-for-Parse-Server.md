@@ -14,4 +14,4 @@ Your application Id can be obtained from the Azure Portal:
 3. Click on your Parse Server, then **All Settings**.
 4. Select **Application settings** on the Settings blade.
 5. Scroll down to the **App settings** area.
-6. Your application Id is named APP_ID - it will be a GUID.
+6. Your application Id is named `APP_ID` - it will be a GUID.
