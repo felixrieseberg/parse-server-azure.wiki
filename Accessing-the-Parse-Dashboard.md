@@ -1,1 +1,1 @@
-// Waiting for an explanation on how to access the Parse Dashboard
+You can access the Parse Dashboard through the SCM site.  If your Parse Server was created with the name `contoso-mobile`, then your Parse Dashboard will be located at `https://contoso-mobile.scm.azurewebsites.net/parse-dashboard`
