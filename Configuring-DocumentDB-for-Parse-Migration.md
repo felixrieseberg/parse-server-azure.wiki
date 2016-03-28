@@ -19,6 +19,6 @@ You can find additional instructions on the [Parse Migration Guide](https://gith
 
 Customers who deploy the [Parse Server on managed Azure services](https://github.com/felixrieseberg/parse-server-azure/wiki/Creating-a-new-Parse-Server-on-Azure) template by June 1st, 2016 will receive a free DocumentDB account (limited to 10 DocumentDB Standard collections). This free usage will aid in the evaluation of this template and migration of your Parse application. Billing for DocumentDB usage will be enabled on June 1st, 2016.
 
-**Database migration assistance**
+**Complementary database migration assistance and concierge service**
 
 The DocumentDB team is offering complementary concierge service to all users migrating their Parse database to DocumentDB. If you'd like assistance migrating your database (including adjusting DocumentDB collection limits), please [contact the DocumentDB team](mailto:askdocdb@microsoft.com?subject=Please%20help%20me%20%20migrate%20my%20Parse%20database).
