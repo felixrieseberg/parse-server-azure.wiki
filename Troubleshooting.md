@@ -12,6 +12,7 @@ var config = {
   ...
   filesAdapter: _ => new AzureStorageAdapter(account, container, options),
   ...
+}
 ```
 Note that the default adapter does work - it just doesn't store files in Azure Storage, storing the files in DocumentDB instead.  This can significantly increase the cost of running the service.
 
