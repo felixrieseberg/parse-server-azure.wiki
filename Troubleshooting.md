@@ -1,6 +1,6 @@
 # Updating to latest version
 
-As long as you have not significantly changed your parse server code or implemented cloud code, you can go to your Parse Server App Service -> All Settings -> Deployment Source and click on Sync.  This will overwrite the files at your site root with the latest version.
+The latest template deployment is located at https://github.com/Azure/parse-server-example.  You can update your deployment source to be this repository and sync.  This will overwrite the files at your site root with the latest version.
 
 # Why are files not being stored in blog storage?
 
