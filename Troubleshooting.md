@@ -2,6 +2,8 @@
 
 The latest template deployment is located at https://github.com/Azure/parse-server-example.  You can update your deployment source to be this repository and sync.  This will overwrite the files at your site root with the latest version.
 
+Breaking changes: the parse dashboard is no longer hosted as a site extension.  It can now be found at `https://<appId>:<masterKey>@<site>.azurewebsites.net/parse-dashboard
+
 # Why are files not being stored in blog storage?
 
 Adapter loading has a bug in Parse Server 2.1.4 which causes initialized adapters to be disarded in favor of the default adapter.   We fixed this by back-porting the fix from Parse and deploying into the Marketplace Template, but early adopters may have received the code with the error in it.  
