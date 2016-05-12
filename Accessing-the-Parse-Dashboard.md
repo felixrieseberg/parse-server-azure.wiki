@@ -1,3 +1,7 @@
+The parse dashboard can be accessed at `https://<appId>:<masterKey>@<site>.azurewebsites.net/parse-dashboard`
+
+### Deprecated Dashboard Site Extension
+
 The Parse Dashboard is available through the [Azure Portal](https://portal.azure.com):
 
 1. Select your parse server App Service
