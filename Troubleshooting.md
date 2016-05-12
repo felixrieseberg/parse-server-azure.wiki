@@ -2,7 +2,7 @@
 
 The latest template deployment is located at https://github.com/Azure/parse-server-example.  You can update your deployment source to be this repository and sync.  This will overwrite the files at your site root with the latest version.
 
-Breaking changes: the parse dashboard is no longer hosted as a site extension.  It can now be found at `https://<appId>:<masterKey>@<site>.azurewebsites.net/parse-dashboard`
+In new deployment versions, the parse dashboard is no longer hosted as a site extension.  It can now be found at `https://<appId>:<masterKey>@<site>.azurewebsites.net/parse-dashboard`
 
 # Why are files not being stored in blog storage?
 
